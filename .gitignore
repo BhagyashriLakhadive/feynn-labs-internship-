@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.log
+# Do not commit new generated model bundles
+*.pkl
+*.joblib
